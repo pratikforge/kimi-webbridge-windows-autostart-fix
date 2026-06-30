@@ -1,0 +1,18 @@
+# Runtime state and local installs
+.kimi-webbridge/
+bin/
+logs/
+*.pid
+identity.json
+daemon.pid
+
+# Local/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PowerShell transient files
+*.log
+*.tmp
+*.bak
